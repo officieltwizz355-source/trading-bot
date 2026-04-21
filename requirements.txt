@@ -1,0 +1,6 @@
+ pandas
+pandas_ta
+requests
+numpy
+yfinance
+python-telegram-bot
